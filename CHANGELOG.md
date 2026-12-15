@@ -10,6 +10,8 @@ versioning.
 
 - Clarified the username-only fallback wording: it imports the website and
   username first, then lets you fill in each password in Edit.
+- Split the documentation into [README.md](README.md) and
+  [README.zh-CN.md](README.zh-CN.md), each with a language switcher at the top.
 
 ## [0.2.0] - 2026-12-15
 
