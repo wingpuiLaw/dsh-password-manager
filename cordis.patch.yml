@@ -1,0 +1,10 @@
+- insert:
+    - id: password-manager
+      name: 'dsh-password-manager'
+      config:
+        # Leave empty to use <DSH_HOME>/password-manager. Any absolute folder
+        # is accepted; the encrypted vault.json is moved when this changes in
+        # Settings > Passwords.
+        vaultDir: ''
+        autoFillSingle: true
+        savePrompts: true

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Password manager",
+    "description": "Save passwords and fill them into the in-app browser. Import saved passwords from a Chrome CSV export or paste usernames to add passwords manually. Passwords are encrypted in a storage folder you choose. Open Settings > Passwords to manage saved passwords. Autofill works in the DSH desktop app's sidebar browser; the web version's sandboxed frames cannot be reached."
+  }
+}

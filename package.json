@@ -1,0 +1,60 @@
+{
+  "name": "dsh-password-manager",
+  "version": "0.2.0",
+  "description": "Encrypted password manager for the DSH in-app browser with Chrome CSV import.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Albert Law (wingpuiLaw)",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "password-manager",
+    "autofill",
+    "chrome-import"
+  ],
+  "homepage": "https://github.com/wingpuiLaw/dsh-password-manager#readme",
+  "bugs": {
+    "url": "https://github.com/wingpuiLaw/dsh-password-manager/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wingpuiLaw/dsh-password-manager.git"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "content.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
