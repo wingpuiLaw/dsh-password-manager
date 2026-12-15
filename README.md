@@ -35,6 +35,12 @@ For local development, install this checkout directly instead:
 dsh plugin --profile <profile> add <path-to-dsh-password-manager>
 ```
 
+To install it from a DSH plugin index, enable **Custom plugin indexes** under **Plugins → Experimental plugins**, then add this format-1 index URL in **Plugins → Discover → Add index source**:
+
+```text
+https://raw.githubusercontent.com/wingpuiLaw/dsh-password-manager/main/index.json
+```
+
 Then open **Settings → Passwords**. On the default Desktop layout, Settings is under the account menu at the bottom of the left sidebar.
 
 ## Settings and configuration
@@ -143,6 +149,12 @@ dsh plugin --profile <profile> add github:wingpuiLaw/dsh-password-manager
 
 ```text
 dsh plugin --profile <profile> add <path-to-dsh-password-manager>
+```
+
+也可以通过 DSH 插件索引安装：在 **插件 → 实验性插件** 中启用“自定义插件索引”，然后在 **插件 → 发现 → 添加索引源** 中添加本仓库的 format 1 索引 URL：
+
+```text
+https://raw.githubusercontent.com/wingpuiLaw/dsh-password-manager/main/index.json
 ```
 
 安装后打开 **设置 → 密码**。默认桌面布局下，设置入口在左侧边栏底部的账号菜单中。

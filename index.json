@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Password Manager",
+    "zh": "DSH 密码管理器"
+  },
+  "plugins": [
+    {
+      "name": "dsh-password-manager",
+      "title": {
+        "en": "Password Manager",
+        "zh": "密码管理器"
+      },
+      "description": {
+        "en": "Encrypted password manager for the DSH in-app browser with save prompts, trusted autofill, and Chrome CSV import.",
+        "zh": "为 DSH 内置浏览器提供加密密码保存、真实点击自动填充，并支持从 Chrome 导出的 CSV 或仅用户名导入。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNMTIuMiAxNC40YTYuMiA2LjIgMCAxIDEgOC44IDUuNSIgc3Ryb2tlPSIjMjQ3YmJmIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTIwLjUgMjAuMyAyOSAyOC44TTI0LjIgMjQuMmwyLjUtMi41TTI3IDI3bDIuMi0yLjIiIHN0cm9rZT0iIzI0N2JiZiIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjE1IiBjeT0iMTIuNCIgcj0iMS45IiBmaWxsPSIjMjQ3YmJmIi8+Cjwvc3ZnPgo=",
+      "author": "Albert Law (wingpuiLaw)",
+      "homepage": "https://github.com/wingpuiLaw/dsh-password-manager#readme",
+      "repository": {
+        "url": "https://github.com/wingpuiLaw/dsh-password-manager"
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1797342262,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/wingpuiLaw/dsh-password-manager",
+            "commit": "e0ac4e469998d29847a1e7a56301d9154f593a42"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
