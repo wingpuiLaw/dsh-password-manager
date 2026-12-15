@@ -6,6 +6,11 @@ versioning.
 
 ## [Unreleased]
 
+### Changed
+
+- Clarified the username-only fallback wording: it imports the website and
+  username first, then lets you fill in each password in Edit.
+
 ## [0.2.0] - 2026-12-15
 
 ### Added

@@ -76,7 +76,7 @@ Import rules:
 - Multiple rows for the same origin and username are merged. The last non-empty password wins, and an empty row never erases a non-empty one.
 - Existing vault passwords are not replaced by default. Enable **Replace saved passwords when they differ** to update them. A previously imported entry with no password is filled in when a real password is imported for it.
 - A row with a username but no password creates a **username-only** entry. It shows a "No password set" badge and stays out of autofill matches until you open **Edit** and set a password. This makes the fallback below useful without ever filling an empty password.
-- If Chrome export is unavailable, expand **Chrome export not available? Paste usernames instead** in the import panel and paste one `website username` per line (separated by a space or Tab). Add the passwords later through **Edit**.
+- If Chrome export is unavailable, expand **Chrome export not available? Import websites and usernames first** in the import panel and paste one `website username` per line (separated by a space or Tab). Both the website origin and username are imported; passwords are left blank and can be added later through **Edit**.
 - Limits: 8 MiB CSV/text and 20,000 data rows per import.
 
 The exported CSV is plaintext. Delete it from Downloads after importing; DSH stores only the encrypted vault.
@@ -192,7 +192,7 @@ Chrome 桌面版可以导出已保存的密码。本插件不读取 Chrome 的�
 - 同一站点源和用户名的多行会合并：以最后一条非空密码为准，空密码永远不会覆盖已有密码。
 - 默认不覆盖密码库中已保存的不同密码。勾选 **覆盖已保存的不同密码** 后才会更新。之前仅导入用户名、尚无密码的记录，在导入到真实密码时会自动补上密码。
 - 只有用户名、没有密码的行会创建 **仅用户名** 条目：列表显示“尚未设置密码”徽标，并且不会进入自动填充匹配，直到你在 **编辑** 中补上密码。这样下面的回退方式也始终安全。
-- 如果无法从 Chrome 导出，可在导入面板展开 **无法从 Chrome 导出？改为粘贴用户名**，每行粘贴 `网址 用户名`（用空格或 Tab 分隔），之后再通过 **编辑** 手动补密码。
+- 如果无法从 Chrome 导出密码，可在导入面板展开 **无法从 Chrome 导出密码？先导入网址和用户名**，每行粘贴 `网址 用户名`（用空格或 Tab 分隔）。插件会同时导入网址和用户名，密码先留空，之后再通过 **编辑** 手动补填。
 - 限制：每次导入 CSV/文本最大 8 MiB，最多 20,000 行。
 
 导出的 CSV 是明文文件；导入后请从“下载”文件夹删除。DSH 中只保存加密后的密码库。
